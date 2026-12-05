@@ -3340,6 +3340,36 @@
     "source_url": "https://www.axis.com/products/axis-q1971-e"
   },
   {
+    "id": "camera-ip-ai-thong-minh-hp-2cd1t43g3h-ai",
+    "title": "Camera IP AI thông minh HP-2CD1T43G3H-AI",
+    "category": "camera-ai",
+    "apps": [
+      "an-ninh",
+      "toa-nha",
+      "truong-hoc",
+      "nha-may",
+      "bai-xe",
+      "do-thi"
+    ],
+    "brands": [
+      "hikvision"
+    ],
+    "description": "",
+    "model_brand": "hikvision",
+    "model": "Camera IP AI thông minh HP-2CD1T43G3H-AI",
+    "model_note": "4m",
+    "price": 6500000,
+    "image": "assets/images/products/camera-ip-ai-thong-minh-hp-2cd1t43g3h-ai.jpg",
+    "image_alt": "Camera IP AI thông minh HP-2CD1T43G3H-AI Camera IP AI thông minh HP-2CD1T43G3H-AI",
+    "cta_label": "",
+    "cta_url": "",
+    "order": 97,
+    "updated_at": "2026-12-05T10:49:58Z",
+    "content_html": "<p>Camera IP AI th&ocirc;ng minh HP-2CD1T43G3H-AI&nbsp;</p>\n<p>Camera th&acirc;n trụ ngo&agrave;i trời 4MP Ph&aacute;t hiện người v&agrave; phương tiện c&ugrave;ng Chế độ đ&egrave;n th&ocirc;ng minh</p>\n<ul>\n<li>Cảm bi&ecirc;́n 1/2.8&Prime; progressive scan CMOS</li>\n<li>Chu&acirc;̉n nén H.265 , H.265+ , H.264 , H.264+ ; Hỗ trợ 2 luồng dữ liệu</li>\n<li>Độ nhạy s&aacute;ng Color: 0.005 Lux @ (F1.6, AGC ON)</li>\n<li>Chống ngược s&aacute;ng WDR 120dB, BLC , 3D DNR</li>\n<li>Hỗ trợ chế độ đ&egrave;n th&ocirc;ng minh Smart Hybrid Light</li>\n<li>T&iacute;nh năng ph&aacute;t hiện người v&agrave; phương tiện</li>\n<li>Độ ph&acirc;n giải tối đa (2560 &times; 1440 )20-25fps</li>\n<li>&Ocirc;́ng kính 4mm</li>\n<li>Tầm xa hồng ngoại/&Aacute;nh s&aacute;ng trắng 60m</li>\n<li>T&iacute;ch hợp Micro</li>\n<li>Hỗ trợ dịch vụ Hik-connect, t&ecirc;n miền CameraDDNS</li>\n<li>Vật liệu : Kim loại , Plastic</li>\n<li>Ti&ecirc;u chuẩn chống bụi nước IP67</li>\n<li>Nguồn 12V/PoE chuẩn 802.03af</li>\n</ul>",
+    "keyword": "Camera AI nhận diện Xe , nhận diện khuôn mặt",
+    "keywords": "Camera kiểm soát ra vào cho mỏ"
+  },
+  {
     "id": "dau-ghi-nvr",
     "title": "Đầu ghi NVR",
     "category": "luu-tru",
