@@ -152,15 +152,15 @@
     "cta_label": "",
     "cta_url": "",
     "order": 3,
-    "updated_at": "2026-11-19T10:53:44Z",
-    "content_html": "<p>Cổng xoay, cổng phân làn kiểm soát từng người đi qua lối vào, kết hợp đầu đọc thẻ hoặc nhận diện khuôn mặt. Giải pháp phổ biến ở sảnh tòa nhà văn phòng, cổng nhà máy và trường học, nơi cần kiểm soát lưu lượng lớn mà vẫn nhanh gọn.</p><p>Việc chọn loại cổng (ba càng, cánh xoay, cánh trượt) phụ thuộc lưu lượng, thẩm mỹ sảnh và yêu cầu an ninh. Cameramienbac tư vấn số làn, loại cổng và tích hợp với hệ thống chấm công / ra vào.</p>",
+    "updated_at": "2026-12-14T03:52:13Z",
     "features": [
       "Kiểm soát từng người qua cổng",
       "Tích hợp thẻ, khuôn mặt",
       "Nhiều loại: ba càng, cánh xoay, cánh trượt",
       "Số làn theo lưu lượng giờ cao điểm",
       "Kết nối phần mềm chấm công, quản lý khách"
-    ]
+    ],
+    "content_html": "<p>Cổng xoay, cổng ph&acirc;n l&agrave;n kiểm so&aacute;t từng người đi qua lối v&agrave;o, kết hợp đầu đọc thẻ hoặc nhận diện khu&ocirc;n mặt. Giải ph&aacute;p phổ biến ở sảnh t&ograve;a nh&agrave; văn ph&ograve;ng, cổng nh&agrave; m&aacute;y v&agrave; trường học, nơi cần kiểm so&aacute;t lưu lượng lớn m&agrave; vẫn nhanh gọn.</p>\n<p>Việc chọn loại cổng (ba c&agrave;ng, c&aacute;nh xoay, c&aacute;nh trượt) phụ thuộc lưu lượng, thẩm mỹ sảnh v&agrave; y&ecirc;u cầu an ninh. Cameramienbac tư vấn số l&agrave;n, loại cổng v&agrave; t&iacute;ch hợp với hệ thống chấm c&ocirc;ng / ra v&agrave;o.</p>"
   },
   {
     "id": "camera-nhan-dien-khuon-mat",
