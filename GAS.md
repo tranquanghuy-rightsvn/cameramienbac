@@ -8,7 +8,7 @@
 > ⚠️ Các mục đánh dấu **[ĐỀ XUẤT]** là do bên kỹ thuật suy ra từ cấu trúc site hiện có, CHƯA
 > được khách xác nhận. Khách đổi ý thì sửa code + sửa file này trong CÙNG 1 lượt.
 
-## 0. Phạm vi — ĐÚNG 7 mục, không làm rộng hơn
+## 0. Phạm vi — ĐÚNG 8 mục, không làm rộng hơn
 
 1. **Sản phẩm** — danh mục thiết bị ở `/san-pham/` (+ 8 trang nhóm `/san-pham/<nhóm>/`, cùng
    dùng partial `partials/catalog.html`) và khối "Sản phẩm tiêu biểu" ở 4 trang hãng
@@ -23,6 +23,8 @@
    hỏi đáp), tham khảo tab "Hỏi đáp AI" của khtcard.
 7. **Công cụ SEO & AI cho nội dung** (thêm 19/11/2026, mục III.9) — Rank Math SEO, Smart content SEO,
    Viết bài AI SEO ở form Tin tức + Dự án + Sản phẩm; chọn AI Gemini / Claude / ChatGPT.
+8. **Viết bài tự động** (thêm 20/12/2026, mục III.10) — hàng chờ tiêu đề, mỗi ngày 0h AI viết + chuyển
+   Smart content + đăng 1 bài Tin tức; lịch sử kèm chi phí $.
 
 Ngoài 6 mục trên, GAS còn nhận **form tư vấn** trên website (mục VI-b) — không có ô quản lý
 trong CMS, dữ liệu xem trong sheet `Leads` + email báo.
@@ -180,6 +182,27 @@ Mỗi sản phẩm = 1 thẻ `.pitem` ("dòng sản phẩm" kèm model tiêu bi�
      `gpt-5`) + ô API key (gọi thử trước khi lưu, chỉ hiện dạng che). AI đang chọn lỗi → tự dùng AI khác đã có
      key (ghi rõ ở dòng "AI: …" trong cửa sổ công cụ). Không tính phí/hạn mức (khác adzo) — chi phí theo tài
      khoản API của khách.
+
+10. **Viết bài tự động** (thêm 20/12/2026) — tab "Viết bài tự động", code `gas/auto-writer.js` + `gas/auto-js.html`.
+   - **Hàng chờ** (editor trở lên): nhập nhiều tiêu đề, mỗi dòng 1 bài, dạng `Tiêu đề | từ khoá chính`; chung cho
+     lần nhập: Danh mục, độ dài, từ khoá phụ, ý chính. Tiêu đề trùng slug bài đã đăng / đã có trong danh sách →
+     báo lỗi, không thêm gì. Sửa, xoá, đổi thứ tự, tải ảnh bìa trước (ghi thẳng `<slug>-cover.jpg` như form Tin tức).
+   - **Mỗi ngày 0h** (trigger `autoWriterDaily`, Google chạy trong khoảng 0:00–1:00; admin bật/tắt) lấy 1 bài đầu
+     hàng chờ: `smartOutlineCore_` (dàn ý) → `smartWriteSectionCore_` từng mục → `smartGenerateCore_` mode keep
+     (Smart content) → `saveNewsCore_` (đăng ngay, có `smart_html` + 1 phiên bản "Viết bài tự động"). Dùng AI đang
+     chọn ở mục 9. Văn phong cố định "Chuyên gia, rõ ràng, đáng tin cậy", không ảnh trong bài.
+   - Không có ảnh bìa riêng → mượn ảnh bìa bài mới nhất cùng danh mục (fallback `assets/images/news-1.webp`).
+   - Giới hạn 6 phút/lần chạy: mỗi lần làm các bước tới ~2,5 phút rồi hẹn trigger 1 lần `autoWriterTick` sau
+     1 phút; bước Smart content luôn bắt đầu đầu 1 lần chạy. Bài dở lưu ở sheet `AutoPostState` (cắt 45.000 ký tự).
+     Bước lỗi → thử lại 2 lần cách 2 phút → trạng thái Lỗi (nút "Thử lại" viết tiếp từ bước lỗi). Cùng 1 ngày
+     lịch 0h chỉ mở 1 bài mới (`AUTO_LAST_DAY`); "Viết 1 bài ngay" (admin) không bị giới hạn này.
+     "Viết 1 bài ngay" đánh dấu NGAY bài đầu hàng chờ là "Đang viết" rồi mới hẹn lượt chạy nền (Google thường chạy
+     sau 1–2 phút); bài đang dở mà không có lượt hẹn → tab cảnh báo, nút đổi thành "Chạy tiếp". Tab tự tải lại mỗi 30 giây khi đang viết.
+   - Trigger gọi hàm không có `_` → 2 hàm trigger tự kiểm tra `e.triggerUid` khớp trigger thật của project.
+   - **Chi phí**: `aiToolCall_` ghi token mỗi lần gọi (`AI_USAGE_LOG_`, cả lần bị cắt cụt) → cộng theo model vào
+     sheet `AutoPosts` (`usage_json`) × bảng giá $/1 triệu token. Giá Claude có sẵn (`AUTO_PRICE_DEFAULTS_`, theo
+     trang pricing của Anthropic 12/2026, vd Sonnet 5.5 $2 vào / $10 ra); Gemini/ChatGPT admin tự nhập
+     (`AUTO_PRICES`). Lịch sử hiện từng bài + tổng, tháng này, trung bình/bài; tổng gồm cả lượt gọi của bài lỗi.
 
 ## IV. Danh mục tin tức
 
@@ -369,6 +392,9 @@ Xem mục I.4. Tab "Người dùng" chỉ hiện với admin/root; server chặn
 - `AI_PROVIDER` (`gemini` | `claude` | `openai`), `CLAUDE_API_KEY`, `OPENAI_API_KEY`, `AI_MODEL_GEMINI`,
   `AI_MODEL_CLAUDE`, `AI_MODEL_OPENAI` — công cụ AI viết bài (mục III.9). KHÔNG điền tay: nhập ở tab Nội dung AI
   (key được gọi thử rồi mới lưu). `GEMINI_API_KEY` dùng chung với trợ lý chat (đổi ở thẻ này = đổi cả chat).
+- `AUTO_PRICES` (giá tự nhập `{model: {in, out}}`), `AUTO_LAST_DAY`, `AUTO_LAST_RUN` (nhật ký lần chạy nền gần
+  nhất, hiện ở tab), `AUTO_NEXT_TICK` (giờ hẹn lượt chạy tiếp), `AUTO_FORCE` (chỉ còn để tương thích bản cũ) — Viết bài tự động
+  (mục III.10). KHÔNG điền tay.
 - `NOTIFY_EMAIL` — email nhận báo "Yêu cầu tư vấn mới" từ form trên website (mục VI-b), nhiều
   địa chỉ cách nhau dấu phẩy. Không có giá trị mặc định trong code; trống = không gửi mail
   (yêu cầu vẫn lưu sheet `Leads`).
