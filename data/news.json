@@ -82,5 +82,17 @@
     "cover_alt": "Camera AI là gì? Khác gì camera IP thông thường",
     "updated_at": "2026-12-20T10:24:56Z",
     "smart_ai": true
+  },
+  {
+    "slug": "cham-cong-khuon-mat-bang-ai-giai-phap-thay-may-van-tay-cho-doanh-nghiep-dong-nhan-su",
+    "title": "Chấm công khuôn mặt bằng AI: giải pháp thay máy vân tay cho doanh nghiệp đông nhân sự",
+    "description": "Chấm công khuôn mặt bằng AI giúp doanh nghiệp đông nhân sự khắc phục điểm yếu của máy vân tay: chống chấm hộ, giảm xếp hàng, dữ liệu chính xác.",
+    "category": "giai-phap",
+    "date": "2026-12-21",
+    "read_min": 14,
+    "cover": "assets/images/news-1.webp",
+    "cover_alt": "Chấm công khuôn mặt bằng AI: giải pháp thay máy vân tay cho doanh nghiệp đông nhân sự",
+    "updated_at": "2026-12-20T17:11:02Z",
+    "smart_ai": true
   }
 ]
