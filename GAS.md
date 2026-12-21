@@ -191,7 +191,12 @@ Mỗi sản phẩm = 1 thẻ `.pitem` ("dòng sản phẩm" kèm model tiêu bi�
      hàng chờ: `smartOutlineCore_` (dàn ý) → `smartWriteSectionCore_` từng mục → `smartGenerateCore_` mode keep
      (Smart content) → `saveNewsCore_` (đăng ngay, có `smart_html` + 1 phiên bản "Viết bài tự động"). Dùng AI đang
      chọn ở mục 9. Văn phong cố định "Chuyên gia, rõ ràng, đáng tin cậy", không ảnh trong bài.
-   - Không có ảnh bìa riêng → mượn ảnh bìa bài mới nhất cùng danh mục (fallback `assets/images/news-1.webp`).
+   - **Ảnh bìa KHÔNG BAO GIỜ dùng lại** (quy tắc khách chốt 21/12/2026): ảnh đã là ảnh bìa của 1 bài Tin tức / Dự án
+     thì không bài nào khác được dùng. Không tải ảnh bìa riêng → lấy 1 ảnh CHƯA dùng trong kho
+     `html/assets/images/news-pool/` (16:9, ưu tiên tên `<slug danh mục>-N.jpg`, rồi `chung-N.jpg`, rồi ảnh bất kỳ còn
+     trống). Kho hết ảnh → bài lỗi ngay ở bước dàn ý (chưa tốn token): tải ảnh bìa rồi "Thử lại". Thêm ảnh cho kho =
+     commit file vào thư mục đó. (Trước 21/12/2026 mượn ảnh bìa bài mới nhất cùng danh mục → 2 bài đầu trùng ảnh
+     news-1/news-2, đã đổi sang `<slug>-cover.jpg` riêng.)
    - Giới hạn 6 phút/lần chạy: mỗi lần làm các bước tới ~2,5 phút rồi hẹn trigger 1 lần `autoWriterTick` sau
      1 phút; bước Smart content luôn bắt đầu đầu 1 lần chạy. Bài dở lưu ở sheet `AutoPostState` (cắt 45.000 ký tự).
      Bước lỗi → thử lại 2 lần cách 2 phút → trạng thái Lỗi (nút "Thử lại" viết tiếp từ bước lỗi). Cùng 1 ngày
