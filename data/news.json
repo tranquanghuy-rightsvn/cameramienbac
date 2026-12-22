@@ -106,5 +106,17 @@
     "cover_alt": "Hệ thống nhận diện biển số xe ANPR cho bãi xe chung cư: cách hoạt động và chi phí",
     "updated_at": "2026-12-21T17:07:42Z",
     "smart_ai": true
+  },
+  {
+    "slug": "dau-ghi-nvr-bao-nhieu-kenh-la-du-cach-tinh-cho-van-phong-va-nha-xuong",
+    "title": "Đầu ghi NVR bao nhiêu kênh là đủ? Cách tính cho văn phòng và nhà xưởng",
+    "description": "Đầu ghi NVR bao nhiêu kênh là đủ? Hướng dẫn cách tính số kênh, dự phòng mở rộng và băng thông cho văn phòng và nhà xưởng, tránh mua thừa hoặc thiếu.",
+    "category": "huong-dan",
+    "date": "2026-12-23",
+    "read_min": 13,
+    "cover": "assets/images/news-pool/chung-1.jpg",
+    "cover_alt": "Đầu ghi NVR bao nhiêu kênh là đủ? Cách tính cho văn phòng và nhà xưởng",
+    "updated_at": "2026-12-22T17:10:26Z",
+    "smart_ai": true
   }
 ]
