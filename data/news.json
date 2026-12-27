@@ -130,5 +130,17 @@
     "cover_alt": "Hệ thống an ninh trường học thông minh: 6 hạng mục nhà trường cần có",
     "updated_at": "2026-12-25T17:08:10Z",
     "smart_ai": true
+  },
+  {
+    "slug": "toa-nha-thong-minh-can-nhung-he-thong-an-ninh-nao",
+    "title": "Tòa nhà thông minh cần những hệ thống an ninh nào?",
+    "description": "Tìm hiểu các hệ thống an ninh tòa nhà thông minh cốt lõi cần có giúp kiểm soát an toàn toàn diện, tích hợp vận hành tự động và nâng cao giá trị bất động sản.",
+    "category": "giai-phap",
+    "date": "2026-12-28",
+    "read_min": 13,
+    "cover": "assets/images/news-pool/giai-phap-1.jpg",
+    "cover_alt": "Tòa nhà thông minh cần những hệ thống an ninh nào?",
+    "updated_at": "2026-12-27T17:36:24Z",
+    "smart_ai": true
   }
 ]
