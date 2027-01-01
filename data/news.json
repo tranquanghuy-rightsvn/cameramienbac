@@ -142,5 +142,17 @@
     "cover_alt": "Tòa nhà thông minh cần những hệ thống an ninh nào?",
     "updated_at": "2026-12-27T17:36:24Z",
     "smart_ai": true
+  },
+  {
+    "slug": "so-sanh-camera-hikvision-dahua-hanwha-va-axis-cho-du-an-doanh-nghiep",
+    "title": "So sánh camera Hikvision, Dahua, Hanwha và Axis cho dự án doanh nghiệp",
+    "description": "Phân tích và so sánh camera Hikvision Dahua, Hanwha và Axis chi tiết về bảo mật, AI và chi phí, giúp doanh nghiệp chọn thương hiệu phù hợp cho dự án.",
+    "category": "cong-nghe",
+    "date": "2027-01-02",
+    "read_min": 11,
+    "cover": "assets/images/news-pool/cong-nghe-1.jpg",
+    "cover_alt": "So sánh camera Hikvision, Dahua, Hanwha và Axis cho dự án doanh nghiệp",
+    "updated_at": "2027-01-01T17:32:16Z",
+    "smart_ai": true
   }
 ]
